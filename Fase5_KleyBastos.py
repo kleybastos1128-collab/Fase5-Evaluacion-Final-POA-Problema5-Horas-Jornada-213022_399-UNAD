@@ -1,5 +1,5 @@
 # Kley Bastos
-# C.C: 1101261081
+# C.C: 
 # Grupo: 213022_399
 # Programa: Ingeniería de Sistemas - UNAD
 # Código fuente: autoría propia
